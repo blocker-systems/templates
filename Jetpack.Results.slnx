@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/Jetpack.Results/Jetpack.Results.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Jetpack.End/Jetpack.End.csproj" />
+    <Project Path="tests/Jetpack.Middle/Jetpack.Middle.csproj" />
+    <Project Path="tests/Jetpack.Results.Tests.Unit/Jetpack.Results.Tests.Unit.csproj" />
+    <Project Path="tests/Jetpack.Start/Jetpack.Start.csproj" />
+  </Folder>
+</Solution>

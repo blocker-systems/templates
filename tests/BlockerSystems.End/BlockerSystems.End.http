@@ -1,0 +1,6 @@
+@BlockerSystems.End_HostAddress = http://localhost:5130
+
+GET {{BlockerSystems.End_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

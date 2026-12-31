@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/BlockerSystems.Results/BlockerSystems.Results.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BlockerSystems.End/BlockerSystems.End.csproj" />
+    <Project Path="tests/BlockerSystems.Middle/BlockerSystems.Middle.csproj" />
+    <Project Path="tests/BlockerSystems.Results.Tests.Unit/BlockerSystems.Results.Tests.Unit.csproj" />
+    <Project Path="tests/BlockerSystems.Start/BlockerSystems.Start.csproj" />
+  </Folder>
+</Solution>

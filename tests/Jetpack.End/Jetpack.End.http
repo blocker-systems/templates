@@ -1,0 +1,6 @@
+@Jetpack.End_HostAddress = http://localhost:5130
+
+GET {{Jetpack.End_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

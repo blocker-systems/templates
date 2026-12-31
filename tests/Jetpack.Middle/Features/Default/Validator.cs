@@ -1,0 +1,11 @@
+using FluentValidation;
+
+namespace Jetpack.Middle.Features.Default;
+
+public class Validator : AbstractValidator<Request>
+{
+    public Validator()
+    {
+        RuleFor(x => x.IsValid).NotEqual("false");
+    }
+}
